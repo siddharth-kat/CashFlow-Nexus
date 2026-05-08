@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nexus-primary: #0ea5e9;
+  --nexus-bg: #fafafa;
+  --nexus-card: #ffffff;
+  --nexus-border: #e4e4e7;
+  --nexus-text: #18181b;
+  --nexus-muted: #71717a;
+}
+
+body {
+  @apply font-sans antialiased text-surface-900 bg-surface-50;
+}
+
+/* Minimal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-surface-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-surface-200 rounded-full;
+}

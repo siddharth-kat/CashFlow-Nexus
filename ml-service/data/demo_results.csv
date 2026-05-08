@@ -1,0 +1,21 @@
+Customer,Invoice Amount (₹),Payment Terms (days),Avg Days Late (history),Predicted Days Late,Risk Level,Decision,Recommendation
+TrustCorp Pvt Ltd,"12,000",30,-2.0,0,LOW,APPROVED,Safe to extend standard credit terms
+QuickPay Solutions,"8,500",15,0.5,3,LOW,APPROVED,Safe to extend standard credit terms
+Reliable Industries,"25,000",30,1.0,8,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+FastTrack Logistics,"5,000",15,-1.5,3,LOW,APPROVED,Safe to extend standard credit terms
+Prime Electronics,"18,000",30,2.0,4,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+SteadyBuild Constructions,"9,500",30,0.0,4,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+NovaTech Services,"15,000",15,1.5,3,LOW,APPROVED,Safe to extend standard credit terms
+DelayedGoods Trading,"45,000",45,8.0,11,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+MidRange Supplies,"32,000",30,10.5,7,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+Average Enterprises,"60,000",45,6.0,10,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+SoSo Retailers,"28,000",30,12.0,10,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+Borderline Corp,"50,000",60,5.0,11,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+FiftyFifty Ltd,"75,000",45,7.5,11,MEDIUM,REVIEW,Consider shorter payment terms or partial advance
+SlowPay Distributors,"120,000",60,25.0,23,HIGH,WARNING,Require advance payment or reduce credit limit
+AlwaysLate Industries,"95,000",45,30.0,19,HIGH,WARNING,Require advance payment or reduce credit limit
+RiskyCo International,"200,000",60,35.0,24,HIGH,WARNING,Require advance payment or reduce credit limit
+Defaulter Enterprises,"180,000",60,40.0,24,HIGH,WARNING,Require advance payment or reduce credit limit
+RedFlag Trading Co,"150,000",45,28.0,23,HIGH,WARNING,Require advance payment or reduce credit limit
+LastMinute Pvt Ltd,"85,000",30,22.0,15,HIGH,WARNING,Require advance payment or reduce credit limit
+ChronicDelay Corp,"300,000",60,45.0,28,HIGH,WARNING,Require advance payment or reduce credit limit
